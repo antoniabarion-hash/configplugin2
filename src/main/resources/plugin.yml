@@ -1,0 +1,10 @@
+name: ConfigPlugin
+version: '${project.version}'
+main: br.config.ConfigPlugin
+api-version: '26.1'
+softdepend: [Tagg]
+description: Menu /config com opcoes por jogador
+commands:
+  config:
+    description: Abre o menu de configuracoes
+    aliases: [configs, configuracoes]

@@ -1,0 +1,9 @@
+# Raio (em blocos) ao redor do jogador onde o spawn de monstros/phantoms e bloqueado
+raio-bloqueio-spawn: 64
+
+fast-crystal:
+  # Depois de X quebras seguidas dentro de 1 segundo, o modo rapido pausa
+  max-por-segundo: 3
+  pausa-ms: 1000
+
+# As tags vem do plugin Tagg (/tagg criar, /tagg dar). Nada para configurar aqui.
